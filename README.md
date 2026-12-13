@@ -4,12 +4,11 @@ I had 374 synth packages on a microSD card and a screen just 240 pixels wide. I 
 
 KOM Edition is an independent redesign of Chris Diana’s FM-1 Flip. As you move through your collection, the selected title grows to 4× while neighbouring titles stay visible at 1.5×. Pause on a long name and it scrolls. If you remember the artwork better than the name, switch to a grid with two larger covers.
 
-![Color library](color-library.png)
+![Color library, Mono menu and LCD details](KOM-Color-Mono-LCD.png)
+
+*Simulated screens · Color / Mono / LCD.*
 
 Press Enter once to see the artwork, maker, category and version. Press it again for actions like marking a favourite or renaming the entry. Esc takes you back. The same enlarged selection follows you into the menus, so you can keep reading as you move deeper into the app.
-
-![Mono search menu](mono-menu.png)
-![LCD details](lcd-details.png)
 
 Choose Color, Mono or LCD at startup. The Cardputer remembers your choice. Browse your own .fwsc files offline or open Discover over Wi-Fi. The download includes the manager, an installation guide and corresponding source. Supply your own synth packages and optional .v01 covers.
 
