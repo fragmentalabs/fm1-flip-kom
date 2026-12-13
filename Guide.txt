@@ -1,0 +1,30 @@
+# FM-1 Flip KOM Edition 1.0
+EH KOM · M5Stack Cardputer ADV · 13 December 2026
+
+A community edition of Chris Diana's FM-1 Flip v0.1.7.
+https://github.com/chrisdiana/fm1-flip/tree/v0.1.7
+
+On a 240 × 135 screen, the name of the synth deserves the most space. KOM Edition enlarges the selected title to 4× and keeps the neighbouring names at 1.5×. Pause on a long name to read the rest. The first press of Enter opens a card with the maker, version, category and available artwork. A second press opens actions for that synth.
+
+## Install on the Cardputer ADV
+1. Back up your microSD and keep a copy of your previous Cardputer firmware. Disconnect the FM-1. Start with a charged Cardputer ADV running M5Launcher.
+2. Extract the ZIP. Copy FM1-Flip-KOM-1.0-ADV.bin into /MUSIC/ on a FAT32 microSD. Create the folder if needed.
+3. Put your own .fwsc files directly in /fm1/packages/. Keep existing /fm1/visual/ files for artwork. A generic icon appears when a matching .v01 is missing. Synth packages and third-party cover libraries are separate downloads from their creators.
+4. In M5Launcher choose SD, MUSIC, then the .bin. For a first installation use Install with available space. For an update use Update only if the existing KOM or Visual app is identified. If the launcher asks you to remove another app or repartition, cancel and check your layout. The application requires a 1,984 KiB slot when rounded up to 64 KiB.
+5. Launch KOM, select a theme with Tab or the arrows and press Enter. B/N means black and white. The interface uses both English and Spanish labels. Biblioteca means library, Ficha means details, Buscar means search and Atrás means back.
+
+## Browse
+Up and down move one title. Left and right jump four in list view. Tab cycles through views, including a two-cover grid. S opens search. M opens KOM Mode. Esc returns. Use Discover with configured Wi-Fi to explore the Hub. Downloaded opens your saved collection.
+
+## Before writing to an FM-1
+Installing KOM on the Cardputer is separate from installing a synth on the instrument. Check chip compatibility, create a verified backup and keep power and USB connected throughout a write. Read each confirmation page with Tab. Esc cancels before writing. Holding Enter on the last page can overwrite the instrument firmware.
+
+## Scope and credits
+EH KOM redesigned the device interface, library, navigation, themes and focus animation. Release candidates were used on a Cardputer ADV. The final animation has passed host-side layout checks. On-device timing and end-to-end FM-1 writes for this build remain unverified. Target hardware is Cardputer ADV.
+GPL v3. See LICENSE and the bundled third-party notices. Original FM-1 Flip and rescue project credits are retained in the source.
+
+## Build
+From the source folder with PlatformIO installed, run
+    pio run -e cardputer
+    python3 tools/package_launcher.py cardputer
+The merged image is build/releases/fm1-flip-cardputer.bin.
