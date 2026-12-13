@@ -1,5 +1,6 @@
 # FM-1 Flip KOM Edition 1.0 for Cardputer ADV
 
+![FM-1 Flip KOM Edition 1.0 · EH KOM Patch Lab banner](FM1-KOM-portada.png)
 
 I had 374 synth packages on a microSD card and a screen just 240 pixels wide. I could fit six covers on it, but I could barely tell them apart. So I started with the one thing I kept looking for whenever I picked up the Cardputer. The name of the synth.
 
@@ -26,4 +27,3 @@ The screen previews are simulations rendered from the interface code. The device
 
 
 EH KOM · Based on [FM-1 Flip v0.1.7](https://github.com/chrisdiana/fm1-flip/tree/v0.1.7) · GPL v3
-
