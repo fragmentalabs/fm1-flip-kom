@@ -25,7 +25,7 @@ Choose Color, Mono or LCD at startup. The Cardputer remembers your choice. Brows
 The screen previews are simulations rendered from the interface code. The original theme previews were made for 1.0. Release candidates ran on a Cardputer ADV. The final animation has passed software checks and awaits on-device timing feedback. End-to-end instrument writes are unverified on this build. Back up your instrument before installing a synth.
 
 
-[Download 1.1](https://github.com/fragmentalabs/fm1-flip-kom/releases/tag/v1.1) · [EH KOM Patch Lab](https://ehkom.com/patch-lab/fm1-kom/)
+[Download 1.1](https://github.com/fragmentalabs/fm1-flip-kom/releases/tag/v1.1)
 
 
 EH KOM · Based on [FM-1 Flip v0.1.7](https://github.com/chrisdiana/fm1-flip/tree/v0.1.7) · GPL v3
